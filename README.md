@@ -87,7 +87,7 @@ This internship reinforced my passion for Machine Learning and the importance of
   Hybrid Log Classification System: A machine learning project that classifies system logs into predefined categories using three complementary approaches—regex pattern matching for structured logs, BERT embeddings with logistic regression for complex patterns, and LLMs (via Groq) for reasoning-heavy cases. The system combines these methods intelligently to handle diverse log types efficiently.
 </p>
 <p>
-  <a href="https://github.com/sure-trust/DARAKESU-HEMANTH-PONNAGANTI-g37-ai-ml/blob/main/Final%20capstone%20project/SURE%20Trust%20project%20document.docx" target="_blank"><strong>→ View Full Project Report</strong></a>
+  <a href="https://github.com/047harry/log_classification_system/blob/main/SURE%20Trust%20project%20document.docx" target="_blank"><strong>→ View Full Project Report</strong></a>
 </p>
 
 
