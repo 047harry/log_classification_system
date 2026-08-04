@@ -141,10 +141,11 @@ During my internship period, I volunteered in community service by donating food
 
 - These are just placeholder (sample) images <!-- remove this line -->
 
-<div align="center">
-<img src="https://media.licdn.com/dms/image/v2/D561FAQEJNBia4UCa5w/feedshare-document-images_800/B56Zm5b6SJJkAg-/1/1759752731458?e=1766016000&v=beta&t=7GABy91-0FNbir386wPdJ-Grr385JzS3tR5LQIw1CWg" alt="Community Service Photo 1" width="30%">
-<img src="https://media.licdn.com/dms/image/v2/D561FAQEJNBia4UCa5w/feedshare-document-images_800/B56Zm5b6SJJkAg-/2/1759752731458?e=1766016000&v=beta&t=6RfJQWWqlQUPcCvDnQNW7kR6yf7w-wPDsIPxum409ck" alt="Community Service Photo 2" width="30%">
-<img src="https://media.licdn.com/dms/image/v2/D561FAQEJNBia4UCa5w/feedshare-document-images_800/B56Zm5b6SJJkAg-/3/1759752731458?e=1766016000&v=beta&t=yWaunKdRdLUKBLbmM3UjRYYz-_GSCfWEQ3_R7dW0xLM" alt="Community Service Photo 3" width="30%">
+<div align="center">'
+<img src="https://github.com/user-attachments/assets/27ca8ebf-0c08-4469-a85c-0f7588cb6971" alt="Community Service Photo 1" width="30%">
+<img src="https://github.com/user-attachments/assets/a8a460e0-b67c-4398-9133-730715487cdb" alt="Community Service Photo 2" width="30%">
+<img src="https://github.com/user-attachments/assets/eee2d6a6-f7af-4589-bbe8-b3c14303d17e" alt="Community Service Photo 3" width="30%">
+<img src="https://github.com/user-attachments/assets/9b2af9cb-4958-41f6-9d44-a9906bd7b14d" alt="Community Service Photo 3" width="30%">
 </div>
 
 ---
